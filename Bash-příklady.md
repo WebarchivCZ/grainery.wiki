@@ -11,3 +11,11 @@ kontrola md5 ze souboru
 ./serials/Serials-2014-01-1M_ArchiveIt/Serials-2014-01-1M_ArchiveIt-20140129161718712-00000-15337~crawler00.webarchiv.cz~7778.warc.gz: V POŘÁDKU
 ./serials/Serials-2014-01-1M_ArchiveIt/Serials-2014-01-1M_ArchiveIt-20140129161718736-00001-15337~crawler00.webarchiv.cz~7778.warc.gz: V POŘÁDKU
 ```
+
+jak vypadají soubry s checksum
+```
+[root@war 14]# head -3 2014.md5
+63e3b229f087f0f72d87cca2c3e03f00  ./serials/Serials-2014-01-1M_ArchiveIt/Serials-2014-01-1M_ArchiveIt-20140129162928961-00002-15337~crawler00.webarchiv.cz~7778.warc.gz
+6d174529e7c985a7731ec6ab01e2386b  ./serials/Serials-2014-01-1M_ArchiveIt/Serials-2014-01-1M_ArchiveIt-20140129161718712-00000-15337~crawler00.webarchiv.cz~7778.warc.gz
+be1a74528e631ea0575467f9e58144f8  ./serials/Serials-2014-01-1M_ArchiveIt/Serials-2014-01-1M_ArchiveIt-20140129161718736-00001-15337~crawler00.webarchiv.cz~7778.warc.gz
+```
