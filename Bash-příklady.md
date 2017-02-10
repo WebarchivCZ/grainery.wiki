@@ -19,3 +19,9 @@ jak vypadají soubry s checksum
 6d174529e7c985a7731ec6ab01e2386b  ./serials/Serials-2014-01-1M_ArchiveIt/Serials-2014-01-1M_ArchiveIt-20140129161718712-00000-15337~crawler00.webarchiv.cz~7778.warc.gz
 be1a74528e631ea0575467f9e58144f8  ./serials/Serials-2014-01-1M_ArchiveIt/Serials-2014-01-1M_ArchiveIt-20140129161718736-00001-15337~crawler00.webarchiv.cz~7778.warc.gz
 ```
+
+velikost soubor
+```
+[root@war 14]# du -b 2017/serials/Serials-2017-01-1M_V1_CUNI_ArchiveIt/Serials-2017-01-1M_V1_CUNI_ArchiveIt-20170130232038745-00491-19763~crawler00.webarchiv.cz~7778.warc.gz
+1000062844      2017/serials/Serials-2017-01-1M_V1_CUNI_ArchiveIt/Serials-2017-01-1M_V1_CUNI_ArchiveIt-20170130232038745-00491-19763~crawler00.webarchiv.cz~7778.warc.gz
+```
