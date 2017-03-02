@@ -57,6 +57,8 @@ apatykar.info.          3600    IN      A       217.198.114.12
 ### harvest/logs/harvest_harvest.xml
 Obsahuje metadata k jednotlivým souborům, včetně md5. Vtip je, že md5 máme na úložišti v souborex linuxfixity, ale tady v METSu je i info, kdy MD5 bylo vytvořeno.
 
+<b>Mimoriadne dolezite</b> pre uloziste LTP
+
 ```
 [root@war 13]# cat serials/Serials-2013-07-1M_ArchiveIt/logs/Serials-2013-07-1M_ArchiveItharvest.xml
 <?xml version="1.0" encoding="UTF-8"?>
