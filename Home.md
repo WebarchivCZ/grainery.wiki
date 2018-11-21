@@ -12,17 +12,17 @@ Aaplikace Grainery, která umožňuje pracovat s technickými a administrativní
 ## Vývojářská dokumentace
 
 * [[Instalace]] 
-* [[Python-Packages]]
+* [[Python balíčky]]
 
 ### Extrakce metadat
-* [[Popis-souborů]]
+* [[Popis souborů]]
 * [[Úložiště]]
 * [[Bash příklady]]
 
 ### Frontend
-* [[Frontend---docs]]
+* [[Frontend docs]]
 * [[config]]
-* [[Blueprinty-(views)]]
+* [[Blueprinty (views)]]
 * [[figures.py]]
 * [[functions.py]]
 * [[templates]]
