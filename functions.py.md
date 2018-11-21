@@ -1,7 +1,7 @@
 Soubor s pomocnými funkcemi, které jsou sdílené napříč aplikací.
 
 `def paginationQuery(collection, page, cond={}, limit=Config.ROW_LIMIT):`
-  Vrátí stanovený počet řádků (limit) a přeskočí jich o offset
+* Vrátí stanovený počet řádků (limit) a přeskočí jich o offset
 
 
 
