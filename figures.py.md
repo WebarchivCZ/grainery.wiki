@@ -2,7 +2,7 @@ Soubor s definicí jednotlivých grafů.
 
 Pokud není uvedeno jinak grafy pracují s _pandas.Series_ a využívají knihovnu Bokeh, konkrétně _bokeh.embed; bokeh.plotting_
 
-**def harvestPerYear(x, y)**
+**harvestPerYear(x, y)**
 vytvoření širšího lineárního plot grafu pro počet sklizní za rok, vyžaduje roky a počet sklizní pro jednotlivé roky
  
 **sizePerYear(x, y)**
