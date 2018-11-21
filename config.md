@@ -12,7 +12,8 @@ Základní obecná nastavení
     `PORT = `
 
 Nastavení pro produkční prostředí
-    Rozšířené nastavení připojení k Mongo databázi
+Rozšířené nastavení připojení k Mongo databázi
+
 
 `class ProductionConfig(Config):
     USERNAME = ''
@@ -30,6 +31,7 @@ Nastavení pro produkční prostředí
 
 
 Pro vývojářské prostředí se pak využívá konektor bez přihlašovacích údajů a je zapnutý debug mód
+
 
 `class DevelopmentConfig(Config):
     DEBUG = True
