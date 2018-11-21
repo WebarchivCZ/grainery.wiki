@@ -14,19 +14,23 @@ Základní obecná nastavení
 Nastavení pro produkční prostředí
 `class ProductionConfig(Config):`
     Rozšířené nastavení připojení k Mongo databázi
-    `PASSWORD = ''`
-    `MONGO_URI = ('mongodb://'`
-                 `+ USERNAME`
-                 `+ ':'`
-                 `+ PASSWORD`
-                 `+ '@'`
-                 `+ Config.HOST`
-                 `+ ':'`
-                 `+ Config.PORT`
-                 `+ '/'`
-                 `+ Config.DBNAME`
+    ` USERNAME = ''`
+    ``PASSWORD = ''``
+
+    ``MONGO_URI = ('mongodb://'``
+                 ``+ USERNAME``
+                 ``+ ':'``
+                 ``+ PASSWORD``
+                 ``+ '@'``
+                 ``+ Config.HOST``
+                 ``+ ':'``
+                 ``+ Config.PORT``
+                 ``+ '/'``
+                 ``+ Config.DBNAME``
+
 
 Pro vývojářské prostředí se pak využívá konektor bez přihlašovacích údajů a je zapnutý debug mód
+
 `class DevelopmentConfig(Config):`
     `DEBUG = True`
     `MONGO_URI = ('mongodb://'`
