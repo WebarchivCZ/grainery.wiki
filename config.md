@@ -34,7 +34,8 @@ Rozšířené nastavení připojení k Mongo databázi
 
 Pro vývojářské prostředí se pak využívá konektor bez přihlašovacích údajů a je zapnutý debug mód
  
-  class DevelopmentConfig(Config):
+
+    class DevelopmentConfig(Config):
     DEBUG = True
     MONGO_URI = ('mongodb://'
                  + Config.HOST
