@@ -20,7 +20,7 @@ Aaplikace Grainery, která umožňuje pracovat s technickými a administrativní
 * [[Bash příklady]]
 
 ### Frontend
-* [[Frontend docs]]
+* [[Frontend   docs]]
 * [[config]]
 * [[Blueprinty (views)]]
 * [[figures.py]]
