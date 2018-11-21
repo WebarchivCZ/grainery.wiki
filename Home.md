@@ -11,13 +11,13 @@ Aaplikace Grainery, která umožňuje pracovat s technickými a administrativní
 
 ## Vývojářská dokumentace
 
-*[[Instalace]] 
-*[[Python-Packages]]
+* [[Instalace]] 
+* [[Python-Packages]]
 
 ### Extrakce metadat
 * [[Popis-souborů]]
 * [[Úložiště]]
-* [[Bash-př%C3%ADklady]]
+* [[Bash příklady]]
 
 ### Frontend
 * [[Frontend---docs]]
