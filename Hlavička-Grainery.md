@@ -8,7 +8,8 @@ _př. harvest_
 
 ## author 	
 pole obsahující jméno autora, který vytvoři lzáznam 
-př. NKCR
+
+_př. NKCR_
 
 ## date	
 bla bla
