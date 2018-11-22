@@ -1,4 +1,4 @@
-Hlavička grainery jsou metadata o vzniku metadat a jsou pro všechny typy metadatových záznamů stejné. Každý metadatový záznam začíná hlavičkou nehledě na jehgo typ.
+Hlavička Grainery jsou metadata o vzniku metadat a jsou pro všechny typy metadatových záznamů stejné. Každý metadatový záznam začíná hlavičkou nehledě na jehgo typ.
 
 obahuje tyto pole:
 ### type	
