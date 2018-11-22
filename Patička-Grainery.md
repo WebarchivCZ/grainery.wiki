@@ -1,0 +1,1 @@
+Patičku Grainery tvoří informace o kontrolním součtu kontejneru. Je ukazatelem toho, zda je kontejner v pořádku, jestli nebyl zničen nebo poškozen. Každý metadatový záznam končí touto patičkou.
