@@ -3,7 +3,8 @@ Hlavička grainery jsou metadata o vzniku metadat a jsou pro všechny typy metad
 obahuje tyto pole:
 ## type	
 popis pole
-př. harvest
+
+_př. harvest_
 
 ## author 	
 pole obsahující jméno autora, který vytvoři lzáznam 
