@@ -1,12 +1,12 @@
 Hlavička grainery jsou metadata o vzniku metadat a jsou pro všechny typy metadatových záznamů stejné. Každý metadatový záznam začíná hlavičkou nehledě na jehgo typ.
 
 obahuje tyto pole:
-## type	
+### type	
 popis pole
 
 _př. harvest_
 
-## author 	
+### author 	
 pole obsahující jméno autora, který vytvoři lzáznam 
 
 _př. NKCR_
