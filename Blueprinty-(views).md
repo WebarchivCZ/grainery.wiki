@@ -10,15 +10,20 @@ routes:
 ## harvests.py
 Zobrazení dat, stránky s jednotlivých tabulkami a navigace v nich.
 
+Každý metadatový záznam má svoji výčtovou tabulku a tabulku s výpisem. Výpis sklizní a indexů je dostupný z dashboardu, výpis kontejnerů pak ze sklizně, ke které náleží. 
+
+V souboru jsou definovány dotazy do databáze a cesty k HTML templates, které se starají o zobrazení samotní stránky a prezentaci metadat.
+
 routes:
 * /harvests
 * /harvest
 * /container
 * /containers
+* /cdxs
+* /cdx
 
 ## search.py
 Fulltextové vyhledávání, prozatím se vyhledává pouze v tabulce harvest a pomocí harvestID
-TODO rozšířit vyhledávání pro další pole
 
 routes:
 * /search
