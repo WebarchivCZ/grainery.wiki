@@ -5,6 +5,7 @@ Aplikace Grainery, která umožňuje pracovat s technickými a administrativním
 
 ## Metadatová specifikace
 
+* [[Popis aplikace]]
 * [[Hlavička Grainery]]
 * [[Harvest]]
    * [[Sekce harvest]]
