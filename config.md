@@ -10,6 +10,12 @@ Základní obecná nastavení se nachází v souboru frontend/config/config.py
     DBNAME = 
     HOST = 
     PORT = 
+    
+    názvy MONGODB kolekcí, Grainery potřebuje celkem tři kolekce
+    HARVEST = mongo.db.harvest
+    CONTAINER = mongo.db.container
+    INDEX = mongo.db.cdx
+
 
 Nastavení pro produkční prostředí
 Rozšířené nastavení připojení k Mongo databázi
