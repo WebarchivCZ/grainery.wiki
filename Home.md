@@ -7,6 +7,7 @@ Aplikace Grainery umožňuje pracovat s technickými a administrativními metada
 
 * [[Popis aplikace]]
 * [[Hlavička Grainery]]
+* [[Patička Grainery]]
 * [[Harvest]]
    * [[Sekce harvest]]
    * [[harvestCrawl]]
