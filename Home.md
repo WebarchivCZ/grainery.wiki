@@ -13,7 +13,7 @@ Aplikace Grainery umožňuje pracovat s technickými a administrativními metada
    * [[HarvestCrawl]]
    * [[Commentaries]]
 * [[Container]]
-   * [[Container (formát)]]
+   * [[Container (kontejner)]]
    * [[Type]]
 * [[CDX]]
    * [[CDX (index)]]
