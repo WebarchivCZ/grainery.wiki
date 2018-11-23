@@ -35,9 +35,10 @@ _př. Zdenko Vozár, webarchiv@nkp.cz_
 
 ## robots
 Informace o tom, zda je respektována restrikce robots.txt.
+
 Může nabývat hodnot:
-	yes - je respektována
-	no - není respektována
+* yes - je respektována
+* no - není respektována
 
 _př. yes_
 
