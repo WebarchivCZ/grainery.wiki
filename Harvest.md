@@ -3,8 +3,8 @@ Harvest (sklizeň) je proces sběru dat z webu, který spočívá v automatizova
 Harvest se skládá z těchto sekcí:
 
 * [[Hlavička Grainery]]
-* [[harvest (sklizeň)]]
-* [[harvestCrawl]]
-* [[commentaries]]
+* [[Harvest (sklizeň)]]
+* [[HarvestCrawl]]
+* [[Commentaries]]
 * [[Patička Grainery]]
 
