@@ -1,9 +1,10 @@
 Hlavičku Grainery tvoří metadata o vzniku metadat a jsou pro všechny typy metadatových záznamů stejná. Každý metadatový záznam začíná touto hlavičkou.
 
-### record
+# record
 ## type
-  Typ metadatového záznamu (může nabývat hodnot buď harvest, container nebo cdx).
-  _př. container _
+Typ metadatového záznamu (může nabývat hodnot buď harvest, container nebo cdx).
+
+_př. container _
 
 ## author
 Tvůrce metadatového záznamu (primárně NK ČR).
