@@ -9,10 +9,14 @@ Aplikace Grainery umožňuje pracovat s technickými a administrativními metada
 * [[Hlavička Grainery]]
 * [[Patička Grainery]]
 * [[Harvest]]
-   * [[Sekce harvest]]
+   * [[harvest]]
    * [[harvestCrawl]]
+   * [[commentaries]]
 * [[Container]]
+   * [[container (formát)]]
 * [[CDX]]
+   * [[cdx (index)]]
+
 
 
 
