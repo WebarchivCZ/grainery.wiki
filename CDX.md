@@ -3,6 +3,6 @@ Index je databázová konstrukce, sloužící ke zrychlení vyhledávacích a do
 Index se skládá z těchto sekcí:
 
 * [[Hlavička Grainery]]
-* [[cdx (index)]]
+* [[Cdx (index)]]
 * [[Patička Grainery]]
 
