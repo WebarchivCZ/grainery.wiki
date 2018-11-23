@@ -3,7 +3,7 @@ Specializovaný kontejnerový formát umožňuje agregaci jednotlivých fragment
 Container se skládá z těchto sekcí:
 
 * [[Hlavička Grainery]]
-* [[Container (formát)]]
+* [[Container]]
 * [[Type]]
 * [[Patička Grainery]]
 
