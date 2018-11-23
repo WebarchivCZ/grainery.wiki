@@ -19,8 +19,6 @@ Aplikace Grainery umožňuje pracovat s technickými a administrativními metada
    * [[CDX]]
 
 
-
-
 ## Vývojářská dokumentace
 
 * [[Instalace]] 
