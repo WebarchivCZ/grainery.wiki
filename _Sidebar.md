@@ -1,4 +1,5 @@
-## Metadatová specifikace
+## Navigace
+### Metadatová specifikace
 
 * [[Popis aplikace]]
 * [[Hlavička Grainery]]
@@ -14,17 +15,17 @@
    * [[CDX]]
 
 
-## Vývojářská dokumentace
+### Vývojářská dokumentace
 
 * [[Instalace]] 
 * [[Python balíčky]]
 
-### Extrakce metadat
+**Extrakce metadat**
 * [[Popis souborů]]
 * [[Úložiště]]
 * [[Bash příklady]]
 
-### Frontend
+**Frontend**
 * [[Frontend   docs]]
 * [[config]]
 * [[Blueprinty (views)]]
