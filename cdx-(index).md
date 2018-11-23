@@ -12,7 +12,7 @@ Kde se index kontejneru nachází.
 
 ```
 _př. ./logs/index/Serials-2013-07-1M_ArchiveIt-20130722150002470-00000-5644~crawler00.webarchiv.cz~7778.warc.gz.cdx_
-...
+```
 
 ## md5
 Hash (otisk) indexu, kontrolní součet.
