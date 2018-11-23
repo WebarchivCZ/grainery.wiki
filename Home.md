@@ -14,6 +14,7 @@ Aplikace Grainery umožňuje pracovat s technickými a administrativními metada
    * [[commentaries]]
 * [[Container]]
    * [[container (formát)]]
+   * [[type]]
 * [[CDX]]
    * [[cdx (index)]]
 
