@@ -3,7 +3,7 @@ Specializovaný kontejnerový formát umožňuje agregaci jednotlivých fragment
 Harvest se skládá z těchto sekcí:
 
 * [[Hlavička Grainery]]
-* [[container]]
+* [[container (formát)]]
 * [[type]]
 * [[Patička Grainery]]
 
