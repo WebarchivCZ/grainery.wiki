@@ -12,7 +12,7 @@ Aplikace Grainery umožňuje pracovat s technickými a administrativními metada
    * [[Sekce harvest]]
    * [[harvestCrawl]]
 * [[Container]]
-* [[Cdx]]
+* [[CDX]]
 
 
 
