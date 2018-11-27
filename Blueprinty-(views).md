@@ -23,7 +23,8 @@ routes:
 * /cdx
 
 ## search.py
-Fulltextové vyhledávání, prozatím se vyhledává pouze v tabulce harvest a pomocí harvestID
+Zde je stránka pro zobrazení výsledků fulltextového vyhledávání a funkce pro fulltextové vyhledávání. V tuto chvíli se hledá pouze v kolekci `harvest`.
+Pole, ve kterých se prohledává se nastavují přímo v MongoDB, konkrétně v indexu s název `text` v MongoDB. Tento index musí být vytvořen alespoň s jedním polem, jinak tato stránka nebude fungovat. Ve výchozím nastavení se hledá názvu sklizní a v jejich identifikátorech. 
 
 routes:
 * /search
