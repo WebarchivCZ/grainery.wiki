@@ -20,7 +20,7 @@
 * [[Instalace]] 
 * [[Python balíčky]]
 
-**Extrakce metadat**
+**Postup extrakce provozních metadat**
 * [[Popis souborů]]
 * [[Úložiště]]
 * [[Bash příklady]]
