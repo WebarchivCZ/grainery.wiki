@@ -31,4 +31,3 @@
 * [[Blueprinty (views)]]
 * [[figures.py]]
 * [[functions.py]]
-* [[templates]]
