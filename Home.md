@@ -35,7 +35,7 @@ Aplikace Grainery umožňuje pracovat s technickými a administrativními metada
 * [[Blueprinty (views)]]
 * [[figures.py]]
 * [[functions.py]]
-* [[templates]]
+
 
 
 
