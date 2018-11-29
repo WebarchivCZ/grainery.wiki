@@ -36,3 +36,7 @@ Aplikace Grainery umožňuje pracovat s technickými a administrativními metada
 * [[figures.py]]
 * [[functions.py]]
 * [[templates]]
+
+
+
+_Realizováno v rámci institucionálního výzkumu Národní knihovny České republiky financovaného Ministerstvem kultury ČR v rámci Dlouhodobého koncepčního rozvoje výzkumné organizace._
