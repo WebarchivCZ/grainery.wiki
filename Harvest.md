@@ -16,15 +16,15 @@ _př. urn:uuid:621f785e-9401-4be2-bb48-1039960748fc_
 ## harvestType 
 Označuje, o jaký typ sklizně se jedná, například o měsíční sklizeň, celoplošnou sklizeň, jednorázovou sklizeň apod.
 může nabývat kombinace hodnot:
-V - výběrová sklizeň 
-T - tematická sklizeň 
-1M - měsíční frekvence 
-2M - dvouměsíční frekvence 
-6M - 6ti měsíční frekvence 
-12M - roční frekvence 
-V-1 - jednorázová sklizeň 
-CZ18 - celoplošná sklizeň
-ArchiveIt - jednorázová sklizeň nových semínek
+V - výběrová sklizeň   
+T - tematická sklizeň   
+1M - měsíční frekvence   
+2M - dvouměsíční frekvence   
+6M - 6ti měsíční frekvence   
+12M - roční frekvence   
+V-1 - jednorázová sklizeň   
+CZ18 - celoplošná sklizeň  
+ArchiveIt - jednorázová sklizeň nových semínek  
 
 _př. 1M_ArchiveIt_
 
