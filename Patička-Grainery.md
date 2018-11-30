@@ -8,11 +8,16 @@ Datum, kdy proběhla poslední kontrola integrity dat a jaký byl výsledek (ve 
 _př. 2017-02-17T15:06:44Z_
 
 ## statusOfValidation
-Výsledek kontroly integrity dat. Výsledek kontroly integrity dat. Může nabývat hodnoty FIRST / FIRST-FAILED / VALIDATED / TOBEVALIDATED / FAILED. 
+Výsledek kontroly integrity dat. Výsledek kontroly integrity dat. Může nabývat hodnoty FIRST / FIRST-FAILED / VALIDATED / TOBEVALIDATED / FAILED.
+
 FIRST znamená, že validace ještě nebyla uskutečněná, ale soubor byl zachycen v rámci extrakce z úložiště. 
+
 FIRST-FAILED popisuje, že soubor byl zachycen, přečten, ale nezdařila se tvorba jeho hashe.
+
 VALIDATED znamená, že soubor byl validován a je v garanční době, momentálně nastavené na 700 dní.
+
 TOBEVALIDATED znamená, že soubor byl validován, ale zůstává posledních třicet dní do vypršení garanční doby.
+
 FAILED soubor byl validován oproti hashOrig, ale hashLast je odlišný, případně se md5 nezdařil vůbec (např. nedostupné úložiště) a pole hashLast má hodnotu NA. 
 
 _př. VALIDATED_
