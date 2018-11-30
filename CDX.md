@@ -1,7 +1,7 @@
 ## exists
 Informace o existenci indexu.
 
-Může nabývat hodnot:
+Může nabývat hodnot typu boolean:
 * true - index byl vytvořen
 * false - index nebyl vytvořen
 
@@ -25,7 +25,7 @@ Velikost indexu v bytech.
 _př. 28818264_
 
 ## columns 
-Počet sloupců dle verze indexu.
+Počet sloupců indikující rozdílné verze indexu vyvolané použitím různých verzí indexátoru.
 
 _př. 10_
 
@@ -33,8 +33,3 @@ _př. 10_
 Počet souborů v kontejneru.
 
 _př. 93371_
-
-## version
-Verze indexačního software.
-
-_př. cdx 1.0_
