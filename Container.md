@@ -38,14 +38,12 @@ _př. Zdenko Vozár, webarchiv@nkp.cz_
 ## robots
 Informace o tom, zda je respektována restrikce robots.txt.
 
-Může nabývat hodnot:
-* yes - je respektována
-* no - není respektována
+Může nabývat hodnot: classic, ignore, custom, most-favored, most-favored-set.
 
-_př. yes_
+_př. ignore
 
 ## dateOfOrigin
-Datum vytvoření kontejneru.
+Datum vytvoření kontejneru (ve formátu rok/měsíc/den  hodiny/minuty/vteřiny [%Y-%m-%dT%H:%M:%SZ"]).
 
 _př. 2013-07-22T15:00:02Z_
 
