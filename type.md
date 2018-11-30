@@ -1,4 +1,4 @@
-formát kontejneru
+Formáty kontejneru, které ho definují.
 
 ## format 
 Formát kontejnerového souboru - ARC / WARC. 
@@ -18,4 +18,4 @@ _př. warcinfo_
 ## mimeTypeXML
 Označení souborového formátu na internetu.
 
-_př. application_X-warc - application/warc-fields_
+_př. application/warc-fields_
