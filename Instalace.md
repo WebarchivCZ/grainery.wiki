@@ -24,19 +24,26 @@ git clone https://github.com/WebarchivCZ/grainery.git
 
 #Nainstaluj dependencies pre Extarc a Web Applikáciu
 cd grainery
-pip3 install requirements.txt
+pip3 install -r requirements.txt
 
 ```
 
 ## 1. Rozběhnutí Extarcu
 
-- pro extarc musí byt v stejný zložce i python mod
+- pro extarc musí byt v stejný zložce i knihovna _extarc_grainary_mod.py_
+
+- v případě běhu na jiným systému než WebApp stačí pustit instalaci lokálnich requirements pre ExtArc
+
+```
+cd extarc
+pip3 install -r requirements
+```
 
 ### a. Security considerations
 
 Aplikace používa nezapouzdřený shellový dotazování, k zjednodušenému běhu, co může být problém v nezabezpečených sítích, případne připojení cez slabo zašifrované tunely. Modifikace příkazů, pomocí command injection, typu "rm -rf /" alebo iných, rafinovanejších kousků kódu může mít nedozírne následky, i když je vaše úložište jenom read-only.
 
-*Púštaj nad úložišťom len lokálne vnútry zabezpečenej, alebo izolovanej siete*
+*Pouštěj nad úložišťěm jen lokálne vnitru zabezpečený, nebo izolovaný sítě*
 
 Pro minimalizaci rizik ( #3) With great power comes great responsibility) je třeba pouštět aplikaci pod uživatelem, který není root a ideálně ani sudoer. V nasledujícich releasech plánujem uvést automatizovanú verzi spuštení, která poběží pod servisním účtem.
 
@@ -58,6 +65,8 @@ Systém na kterém běží Extarc musí mít konexi na cílovou databázi. Komun
 
 ```
 docker 
+
+# create collections
 ```
 
 ### d. Runnin' Extarc
@@ -83,8 +92,14 @@ screen -d
 
 
 ## 2. Frontend
+
+### System requirements
+
 1. Grainery je aplikace postavená na frameworku Flask, který je napsaný v Pythonu a je testovaný na Pythonu 3.7.0
 3. Grainery ke svému chodu vyžaduje MongoDB, nejprve vytvořte databázi **grainery** a v ní tři kolekce: **harvest, container, cdx**
+
+### Collections
+
 4. Dalším krokem je vytvoření indexu pro full textové vyhledávání v kolekci harvest. Vytvoření indexu v Mongo shellu
 ```
 set db grainery
@@ -101,4 +116,5 @@ db.harvest.createIndex( { "harvest.name": "text", "harvest.harvestID": "text" } 
 `pip3 install -r requirements.txt`
 
 
+### Konfigurace
 Grainery má defaultně nastavenou produkční konfiguraci, v případě potřeby je to možné změnit v souboru app.py, kde se přepíše řádek `Configuration = cfg.ProductionConfig` na `Configuration = cfg.DevelopmentConfig`
