@@ -24,8 +24,8 @@
 * [[Úložiště]]
 * [[Bash příklady]]
 
-**Frontend**
-* [[Frontend|Frontend-docs]]
+**[[Frontend|Frontend-docs]]**
+
 * [[config]]
 * [[Blueprinty (views)]]
 * [[figures.py]]
