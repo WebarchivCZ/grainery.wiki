@@ -49,7 +49,7 @@ Informace o tom, zda je respektována restrikce robots.txt. Může nabývat hodn
 _př. ignore_
 
 ## http-header-from
-Nastavení user agent headera pro crawlery.
+Nastavení user agent headera pro crawlery. User Agent je soubor informací, které crawler (sklízeč) odesílá webovým stránkám, když se při jejich návštěvě identifikuje jako prohlížeč.
 
 _př. 'webarchiv@nkp.cz', 'http-header-user-agent': 'Mozilla/5.0 (compatible; 'heritrix/3.2.0 ''+http://webarchiv.cz/kontakty/)'_
 
