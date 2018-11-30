@@ -15,7 +15,7 @@ př. ./logs/index/Serials-2013-07-1M_ArchiveIt-20130722150002470-00000-5644~craw
 ```
 
 ## md5
-Hash (otisk) indexu, kontrolní součet.
+Hash, kontrolní součet.
 
 _př. 0dbad33d9cfb2a6e9023501365aa4f23_
 
