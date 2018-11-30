@@ -18,7 +18,6 @@
 ### Vývojářská dokumentace
 
 * [[Instalace]] 
-* [[Python balíčky]]
 
 **Postup extrakce provozních metadat**
 * [[Popis souborů]]
