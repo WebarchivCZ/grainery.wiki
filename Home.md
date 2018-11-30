@@ -22,7 +22,6 @@ Aplikace Grainery umožňuje pracovat s technickými a administrativními metada
 ## Vývojářská dokumentace
 
 * [[Instalace]] 
-* [[Python balíčky]]
 
 ### Extrakce metadat
 * [[Popis souborů]]
