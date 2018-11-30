@@ -16,7 +16,7 @@ FIRST-FAILED popisuje, že soubor byl zachycen, přečten, ale nezdařila se tvo
 
 VALIDATED znamená, že soubor byl validován a je v garanční době, momentálně nastavené na 700 dní.
 
-TOBEVALIDATED znamená, že soubor byl validován, ale zůstává posledních třicet dní do vypršení garanční doby.
+TOBEVALIDATED znamená, že soubor byl validován, ale zbývá posledních třicet dní do vypršení garanční doby.
 
 FAILED soubor byl validován oproti hashOrig, ale hashLast je odlišný, případně se md5 nezdařil vůbec (např. nedostupné úložiště) a pole hashLast má hodnotu NA. 
 
