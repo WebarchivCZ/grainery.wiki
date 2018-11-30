@@ -23,7 +23,7 @@ FAILED soubor byl validován oproti hashOrig, ale hashLast je odlišný, přípa
 _př. VALIDATED_
 
 ## nextValidation
-Datum, kdy bude provedena další kontrola. Standardně +730 dní. V závislosti na něm se nastavuje statusOfValidation (ve formátu rok/měsíc/den  hodiny/minuty/vteřiny [%Y-%m-%dT%H:%M:%SZ"]).
+Datum a čas, do kdy bude provedena další kontrola. Standardně +730 dní. V závislosti na něm se nastavuje statusOfValidation (ve formátu rok/měsíc/den  hodiny/minuty/vteřiny [%Y-%m-%dT%H:%M:%SZ"]).
 
 _př. 2019-02-17T15:06:44Z_
 
