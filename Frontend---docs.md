@@ -5,4 +5,3 @@ Prezentační vrstva Grainery slouží pro procházení a vizualizaci metadat u�
 * [[Blueprinty-(views)]]
 * [[figures.py]]
 * [[functions.py]]
-* [[templates]]
