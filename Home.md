@@ -38,5 +38,7 @@ Aplikace Grainery umožňuje pracovat s technickými a administrativními metada
 
 
 
+Autoři: Marie Haškovcová, Monika Holoubková, Jaroslav Kvasnica, Zdenko Vozár
+
 
 _Realizováno v rámci institucionálního výzkumu Národní knihovny České republiky financovaného Ministerstvem kultury ČR v rámci Dlouhodobého koncepčního rozvoje výzkumné organizace._
