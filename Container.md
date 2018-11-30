@@ -40,7 +40,7 @@ Informace o tom, zda je respektována restrikce robots.txt.
 
 Může nabývat hodnot: classic, ignore, custom, most-favored, most-favored-set.
 
-_př. ignore
+_př. ignore_
 
 ## dateOfOrigin
 Datum vytvoření kontejneru (ve formátu rok/měsíc/den  hodiny/minuty/vteřiny [%Y-%m-%dT%H:%M:%SZ"]).
