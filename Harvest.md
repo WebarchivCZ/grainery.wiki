@@ -54,6 +54,6 @@ Nastavení user agent headera pro crawlery.
 _př. 'webarchiv@nkp.cz', 'http-header-user-agent': 'Mozilla/5.0 (compatible; 'heritrix/3.2.0 ''+http://webarchiv.cz/kontakty/)'_
 
 ## status
-Status sklizně a validace její součástí.
+Status sklizně a validace jejích součástí.
 
 _př. NonValidated_
