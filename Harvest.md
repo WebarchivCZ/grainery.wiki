@@ -14,7 +14,8 @@ Jedinečné označení (identifikátor) sklizně (URN = Uniform Resource Name) s
 _př. urn:uuid:621f785e-9401-4be2-bb48-1039960748fc_
 
 ## harvestType 
-Označuje, o jaký typ sklizně se jedná, například o měsíční sklizeň, celoplošnou sklizeň, jednorázovou sklizeň apod.  
+Označuje, o jaký typ sklizně se jedná, například o měsíční sklizeň, celoplošnou sklizeň, jednorázovou sklizeň apod.
+  
 může nabývat kombinace hodnot:  
 V - výběrová sklizeň     
 T - tematická sklizeň   
