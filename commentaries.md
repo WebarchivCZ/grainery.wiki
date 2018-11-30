@@ -1,7 +1,6 @@
 ## exists 
-Informace o tom, jestli komentář existuje.
+Informace o tom, jestli komentář existuje. Toto pole je určeno pro komentáře ke konkrétním záznamům v bázi. Může nabývat hodnot typu boolean:
 
-Může nabývat hodnot:
 * true - komentář byl vložen
 * false - komentář nebyl vložen
 
