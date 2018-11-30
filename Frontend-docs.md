@@ -2,6 +2,7 @@ Prezentační vrstva Grainery slouží pro procházení a vizualizaci metadat u�
 
 Grainery frontend slouží pro vizualizaci dat vytvořených extraktorem metadat Extarc, a předpokládá databázovou strukturu a podobu JSON, která je definovaná v metadatové specifikaci Grainery.
 
+* [[Úvod|Frontend-docs]]
 * [[config]]
 * [[Blueprinty-(views)]]
 * [[figures.py]]
