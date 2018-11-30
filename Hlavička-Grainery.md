@@ -7,14 +7,14 @@ Typ metadatového záznamu (může nabývat hodnot buď harvest, container nebo 
 _př. container_
 
 ## author
-Tvůrce metadatového záznamu (primárně NK ČR).
+Tvůrce metadatového záznamu (operátor extrahujícího skriptu).
 
-_př. NK ČR_
+_př. Major Haluška_
 
 ## date
-Datum vytvoření metadatového záznamu (ve formátu rok/měsíc/den  hodiny/minuty/vteřiny).
+Datum vytvoření metadatového záznamu (ve formátu rok/měsíc/den  hodiny/minuty/vteřiny  [%Y-%m-%dT%H:%M:%SZ"]).
 
-_př. 2015/01/15 15:52:20_
+_př. 2015-01-15T15:52:20Z_
 
 ## standard 
 Název verze použitého metadatového záznamu.
