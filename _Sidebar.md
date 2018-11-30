@@ -25,7 +25,7 @@
 * [[Bash příklady]]
 
 **Frontend**
-* [[Frontend   docs]]
+* [[Frontend|Frontend-docs]]
 * [[config]]
 * [[Blueprinty (views)]]
 * [[figures.py]]
