@@ -32,3 +32,28 @@ _př. 1M_ArchiveIt_
 Velikost sklizně v bytech, součet velikostí všech komprimovaných kontejnerů.
 
 _př. 239821_
+
+## operator
+Operátor sklizně.
+
+_př. Zdenko Vozár_
+
+## publisher
+Instituce odpovědná za uskutečněný sběr.
+
+_př. National Library of the Czech Republic -  Webarchiv.cz_
+
+## robots
+Informace o tom, zda je respektována restrikce robots.txt. Může nabývat hodnot: classic, ignore, custom, most-favored, most-favored-set.
+
+_př. ignore_
+
+## http-header-from
+Nastavení user agent headera pro crawlery.
+
+_př. 'webarchiv@nkp.cz', 'http-header-user-agent': 'Mozilla/5.0 (compatible; 'heritrix/3.2.0 ''+http://webarchiv.cz/kontakty/)'_
+
+## status
+Status sklizně a validace její součástí.
+
+_př. NonValidated_
