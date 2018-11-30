@@ -1,7 +1,7 @@
 ## logs 
 Log soubory (logy) jsou textové soubory obsahující záznamy o činnosti. Při zpětné analýze slouží k rozpoznání, zda došlo k nějaké chybě, případně k jaké chybě došlo a proč.
 
-Může nabývat hodnot:
+Může nabývat hodnot typu boolean:
 * true - log byl vytvořen
 * false - log nebyl uchován
 
