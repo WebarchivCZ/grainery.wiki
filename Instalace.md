@@ -64,10 +64,10 @@ Systém na kterém běží Extarc musí mít konexi na cílovou databázi. Komun
 ### c. Run MongoDB
 
 ```
-#natáhnuti obrazu
+#natáhnutí obrazu
 sudo docker pull mongo
 
-#standardn=i spuštění
+#standardní spuštění
 sudo docker run -d -p 27017:27017 -v ~/data:/data/db mongo 
 
 # create collections
