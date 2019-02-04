@@ -111,7 +111,7 @@ screen -d
 ```
 use grainery
 
-db.harvest.createIndex( { "harvest.name": "text", "harvest.harvestID": "text" } )
+db.harvest.createIndex( { "harvest.harvestName": "text", "harvest.description": "text", "paths.harvestID": "text" } )
 ```
 
 
