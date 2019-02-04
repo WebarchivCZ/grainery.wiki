@@ -109,7 +109,7 @@ screen -d
 
 4. Dalším krokem je vytvoření indexu pro full textové vyhledávání v kolekci harvest. Vytvoření indexu v Mongo shellu
 ```
-set db grainery
+use grainery
 
 db.harvest.createIndex( { "harvest.name": "text", "harvest.harvestID": "text" } )
 ```
