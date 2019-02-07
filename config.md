@@ -1,45 +1,44 @@
 # Konfigurační soubor
 Základní obecná nastavení se nachází v souboru frontend/config/config.py
+Nachází se zde nastavení pro připojení do databáze a nastavení parametrů aplikace.
 
-    DEBUG = False
+    # mongo connection settings
+    DBNAME = ''
+    PORT = ''
+    HOST = ''
 
-    nastavení počtu řádků u všech tabulek 
-    ROW_LIMIT = 50
-
-    základní nastavení Mongo databáze
-    DBNAME = 
-    HOST = 
-    PORT = 
-
-Nastavení pro produkční prostředí
-Rozšířené nastavení připojení k Mongo databázi
-
-
-    class ProductionConfig(Config):
-    # mongodb user credentials for production run
+    # mongodb user credentials
     USERNAME = ''
     PASSWORD = ''
-    MONGO_URI = ('mongodb://'
-                 + USERNAME
-                 + ':'
-                 + PASSWORD
-                 + '@'
-                 + Config.HOST
-                 + ':'
-                 + Config.PORT
-                 + '/'
-                 + Config.DBNAME)
+
+    # app parameters settings
+    # debug mode, for production run should be false
+    DEBUG = False
+
+    # number of rows in tables
+    ROW_LIMIT = 50
+
+Také zde dochází k finálnímu vytvoření mongo URI
+
+    # creating mongo URI
+    if USERNAME != '' and PASSWORD != '':
+        MONGO_URI = ('mongodb://'
+                     + USERNAME
+                     + ':'
+                     + PASSWORD
+                     + '@'
+                     + HOST
+                     + ':'
+                     + PORT
+                     + '/'
+                     + DBNAME)
+    else:
+        MONGO_URI = ('mongodb://'
+                     + HOST
+                     + ':'
+                     + PORT
+                     + '/'
+                     + DBNAME)
 
 
 
-Pro vývojářské prostředí se pak využívá konektor bez přihlašovacích údajů a je zapnutý debug mód
- 
-
-    class DevelopmentConfig(Config):
-    DEBUG = True
-    MONGO_URI = ('mongodb://'
-                 + Config.HOST
-                 + ':'
-                 + Config.PORT
-                 + '/'
-                 + Config.DBNAME)
