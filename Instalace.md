@@ -119,4 +119,4 @@ db.harvest.createIndex( { "harvest.harvestName": "text", "harvest.description": 
 
 
 ### Konfigurace
-Grainery má defaultně nastavenou produkční konfiguraci, v případě potřeby je to možné změnit v souboru app.py, kde se přepíše řádek `Configuration = cfg.ProductionConfig` na `Configuration = cfg.DevelopmentConfig`
+Veškeré nastavení probíhá v souboru config.py, kde je možné, mimo nastavení připojení k databázi, zapnout debug mód nebo nastavit defaultní počet řádků pro tabulky
