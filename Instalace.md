@@ -117,6 +117,7 @@ db.harvest.createIndex( { "harvest.harvestName": "text", "harvest.description": 
 
 5. Připojení aplikace k MongoDB se nastavuje v [[config]] souboru frontend/config/config.py (při první instalaci přepište `config_default.py` na `config.py`)
 
+6. Aby fungovalo logování systémových chyb a vyhledávání musí být v kořenovém adresáři aplikace existovat adresář /logs.
 
 ### Konfigurace
 Veškeré nastavení probíhá v souboru config.py, kde je možné, mimo nastavení připojení k databázi, zapnout debug mód nebo nastavit defaultní počet řádků pro tabulky
