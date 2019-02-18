@@ -7,7 +7,7 @@ routes:
 * /
 * /dashboard-containers
 
-## harvests.py
+## browse.py
 Zobrazení dat, stránky s jednotlivých tabulkami a navigace v nich.
 
 Každý metadatový záznam má svoji výčtovou tabulku a tabulku s výpisem. Výpis sklizní a indexů je dostupný z dashboardu, výpis kontejnerů pak ze sklizně, ke které náleží. 
@@ -28,3 +28,12 @@ Pole, ve kterých se prohledává se nastavují přímo v MongoDB, konkrétně v
 
 routes:
 * /search
+
+## api.py
+API rozhraní, které umožňuje získat informace o kontejnerch a sklizních ve formátu JSON
+
+routes:
+* /api/harvests
+* /api/harvest/<id>
+* /api/containers/<harvestID>
+* /api/container/<filename>
