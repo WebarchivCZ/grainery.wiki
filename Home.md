@@ -32,8 +32,7 @@ Aplikace Grainery umožňuje pracovat s technickými a administrativními metada
 * [[Úvod|Frontend-docs]]
 * [[config]]
 * [[Blueprinty (views)]]
-* [[figures.py]]
-* [[functions.py]]
+* [[API]]
 
 
 
