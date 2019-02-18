@@ -29,4 +29,3 @@
 * [[Config]]
 * [[Blueprinty (views)]]
 * [[API]]
-* [[Functions.py]]
