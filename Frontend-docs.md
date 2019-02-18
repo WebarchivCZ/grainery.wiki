@@ -5,5 +5,4 @@ Grainery frontend slouží pro vizualizaci dat vytvořených extraktorem metadat
 * [[Úvod|Frontend-docs]]
 * [[config]]
 * [[Blueprinty-(views)]]
-* [[figures.py]]
-* [[functions.py]]
+* [[API]]
