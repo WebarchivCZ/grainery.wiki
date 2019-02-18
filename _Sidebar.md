@@ -28,5 +28,5 @@
 * [[Úvod|Frontend-docs]]
 * [[Config]]
 * [[Blueprinty (views)]]
-* [[Figures.py]]
+* [[API]]
 * [[Functions.py]]
