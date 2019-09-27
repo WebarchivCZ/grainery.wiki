@@ -32,9 +32,9 @@ _př. Serials_1M_ArchiveIt_
 
 _př. 1M_ArchiveIt_
 
-EDIT:
+EDIT (návrh na změnu pole, do budoucna kombincace pole #harvestType a pole #harvestSuffix = dictionary[#harvestFreq]):
 
-###harvestType:
+### harvestType:
 
 - Topics - Speciální výběrová sklizeň
 - Serials - Každoměsíční sklizeň (Kombinace Vyběrových sklizní s různou roční frekvencí)
