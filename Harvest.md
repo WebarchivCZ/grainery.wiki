@@ -14,7 +14,7 @@ Jedinečné označení (identifikátor) sklizně (URN = Uniform Resource Name) s
 _př. urn:uuid:621f785e-9401-4be2-bb48-1039960748fc_
 
 ## harvestType 
-Označuje, o jaký typ sklizně se jedná, například o měsíční sklizeň, celoplošnou sklizeň, jednorázovou sklizeň apod. (EDIT: do budoucna kombincace pole #harvestType a pole #harvestSuffix = dictionary[#harvestFreq])
+Označuje, o jaký typ sklizně se jedná, například o měsíční sklizeň, celoplošnou sklizeň, jednorázovou sklizeň apod. (EDIT: do budoucna kombincace pole #harvestType a pole #harvestSuffix = list[#harvestFreq])
 
 _př. Serials_1M_ArchiveIt_
 
@@ -34,6 +34,7 @@ _př. 1M_ArchiveIt_
 
 EDIT (návrh na změnu pole, do budoucna kombincace pole #harvestType a pole #harvestSuffix = dictionary[#harvestFreq]):
 
+## harvestName ->
 ### harvestType:
 
 - Topics - Speciální výběrová sklizeň
@@ -42,10 +43,12 @@ EDIT (návrh na změnu pole, do budoucna kombincace pole #harvestType a pole #ha
 - Tests - Testovací sklizeň
 - Requests - Vyžádaná sklizeň v spolupráci s jinou institucí
 
+### harvestSuffix[harvestFreq]
+Přídomek sklizně. Obsahuje 1 až víc polí harvest Freq v zmysle listu.
 ### harvestFreq
 (depr. - V - výběrová sklizeň     
 - T - tematická sklizeň )
-- datum RRRR-MM(-DD) + název - typické pro tématické sklizne 
+- datum RRRR-MM(-DD) + název - typické pro Topics, Tests a Requests typ sklizne, vynimka - nejde o frekvenci ale specifikaci v v časovým bodě
 - 1M - měsíční frekvence   
 - 2M - dvouměsíční frekvence   
 - 6M - 6ti měsíční frekvence   
