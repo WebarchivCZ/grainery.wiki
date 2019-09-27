@@ -14,20 +14,50 @@ Jedinečné označení (identifikátor) sklizně (URN = Uniform Resource Name) s
 _př. urn:uuid:621f785e-9401-4be2-bb48-1039960748fc_
 
 ## harvestType 
-Označuje, o jaký typ sklizně se jedná, například o měsíční sklizeň, celoplošnou sklizeň, jednorázovou sklizeň apod.
-  
-může nabývat kombinace hodnot:  
-V - výběrová sklizeň     
-T - tematická sklizeň   
-1M - měsíční frekvence   
-2M - dvouměsíční frekvence   
-6M - 6ti měsíční frekvence   
-12M - roční frekvence   
-V-1 - jednorázová sklizeň   
-CZ18 - celoplošná sklizeň  
-ArchiveIt - jednorázová sklizeň nových semínek  
+Označuje, o jaký typ sklizně se jedná, například o měsíční sklizeň, celoplošnou sklizeň, jednorázovou sklizeň apod. (EDIT: do budoucna kombincace pole #harvestType a pole #harvestSuffix = dictionary[#harvestFreq])
+
+_př. Serials_1M_ArchiveIt_
+
+(suffix) může nabývat kombinace hodnot frekvence a typu:  
+- V - výběrová sklizeň     
+- T - tematická sklizeň   
+- 1M - měsíční frekvence   
+- 2M - dvouměsíční frekvence   
+- 6M - 6ti měsíční frekvence   
+- 12M - roční frekvence   
+- V-1 - jednorázová sklizeň   
+- CZ18 - celoplošná sklizeň  
+- ArchiveIt - jednorázová sklizeň nových semínek
+- OneShot - další přidaná jednorázová semínka  
 
 _př. 1M_ArchiveIt_
+
+EDIT:
+
+###harvestType:
+
+- Topics - Speciální výběrová sklizeň
+- Serials - Každoměsíční sklizeň (Kombinace Vyběrových sklizní s různou roční frekvencí)
+- Totals - Celoplošná sklizeň domény
+- Tests - Testovací sklizeň
+- Requests - Vyžádaná sklizeň v spolupráci s jinou institucí
+
+### harvestFreq
+(depr. - V - výběrová sklizeň     
+- T - tematická sklizeň )
+- datum RRRR-MM(-DD) + název - typické pro tématické sklizne 
+- 1M - měsíční frekvence   
+- 2M - dvouměsíční frekvence   
+- 6M - 6ti měsíční frekvence   
+- 12M - roční frekvence   
+- V-1 - jednorázová sklizeň   
+- CZ18 - celoplošná sklizeň  
+- ArchiveIt - jednorázová sklizeň nových semínek
+- OneShot - další přidaná jednorázová semínka 
+
+
+  
+
 
 ## size
 Velikost sklizně v bytech, součet velikostí všech komprimovaných kontejnerů.
