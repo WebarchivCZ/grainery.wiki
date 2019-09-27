@@ -32,10 +32,11 @@ _př. Serials_1M_ArchiveIt_
 
 _př. 1M_ArchiveIt_
 
-EDIT (návrh na změnu pole, do budoucna kombincace pole #harvestType a pole #harvestSuffix = dictionary[#harvestFreq]):
+
 
 ## harvestName ->
-### harvestType:
+### (edit) harvestType:
+Návrh na změnu jednotnýho pole #harvestType, do budoucna kombinace pole #harvestType a pole #harvestSuffix = dictionary[#harvestFreq]).
 
 - Topics - Speciální výběrová sklizeň
 - Serials - Každoměsíční sklizeň (Kombinace Vyběrových sklizní s různou roční frekvencí)
@@ -43,9 +44,9 @@ EDIT (návrh na změnu pole, do budoucna kombincace pole #harvestType a pole #ha
 - Tests - Testovací sklizeň
 - Requests - Vyžádaná sklizeň v spolupráci s jinou institucí
 
-### harvestSuffix[harvestFreq]
+### (edit) harvestSuffix[harvestFreq]
 Přídomek sklizně. Obsahuje 1 až víc polí harvest Freq v zmysle listu.
-### harvestFreq
+### (edit) harvestFreq
 (depr. - V - výběrová sklizeň     
 - T - tematická sklizeň )
 - datum RRRR-MM(-DD) + název - typické pro Topics, Tests a Requests typ sklizne, vynimka - nejde o frekvenci ale specifikaci v v časovým bodě
