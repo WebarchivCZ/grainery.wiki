@@ -1,3 +1,39 @@
+## V.03 pole:
+
+[harvestName](#harvestname) [, (!zmena v.04)](#v04harvestname--)
+
+[date](#date)
+
+[harvestID](#harvestID)
+
+[harvestType](#harvestType) [, (!zmena v.04)](#v04-harvesttype)
+
+[size](#size)
+
+[operator](#operator)
+
+[publisher](#publisher)
+
+[robots](#robots)
+
+[http-header-from](#http-header-from)
+
+[status](#status)
+
+## V.04 změna, pole:
+
+[harvestName](#v04harvestname--)
+
+-> harvestNameFull
+
+-> harvestType
+
+-> harvestSuffix[harvestFreq]
+
+-> -> harvestFreq
+
+# Pole
+
 ## harvestName
 Název sklizně definovaný WARCy. WARCy definující stejnou sklizeň se řadí jako její součásti.
 
@@ -33,36 +69,6 @@ _př. Serials_1M_ArchiveIt_
 _př. 1M_ArchiveIt_
 
 
-
-## harvestName ->
-### (edit) harvestType:
-Návrh na změnu jednotnýho pole #harvestType, do budoucna kombinace pole #harvestType a pole #harvestSuffix = dictionary[#harvestFreq]).
-
-- Topics - Speciální výběrová sklizeň
-- Serials - Každoměsíční sklizeň (Kombinace Vyběrových sklizní s různou roční frekvencí)
-- Totals - Celoplošná sklizeň domény
-- Tests - Testovací sklizeň
-- Requests - Vyžádaná sklizeň v spolupráci s jinou institucí
-
-### (edit) harvestSuffix[harvestFreq]
-Přídomek sklizně. Obsahuje 1 až víc polí harvest Freq v zmysle listu.
-### (edit) harvestFreq
-(depr. - V - výběrová sklizeň     
-- T - tematická sklizeň )
-- datum RRRR-MM(-DD) + název - typické pro Topics, Tests a Requests typ sklizne, vynimka - nejde o frekvenci ale specifikaci v v časovým bodě
-- 1M - měsíční frekvence   
-- 2M - dvouměsíční frekvence   
-- 6M - 6ti měsíční frekvence   
-- 12M - roční frekvence   
-- V-1 - jednorázová sklizeň   
-- CZ18 - celoplošná sklizeň  
-- ArchiveIt - jednorázová sklizeň nových semínek
-- OneShot - další přidaná jednorázová semínka 
-
-
-  
-
-
 ## size
 Velikost sklizně v bytech, součet velikostí všech komprimovaných kontejnerů.
 
@@ -92,3 +98,45 @@ _př. 'webarchiv@nkp.cz', 'http-header-user-agent': 'Mozilla/5.0 (compatible; 'h
 Status sklizně a validace jejích součástí.
 
 _př. NonValidated_
+
+
+## (v04)harvestName ->
+
+### harvestNameFull
+obsahuje mimo plného pole harvestNameFull:
+
+(eg.:
+Serials 2013-07-1M_ArchiveIt_
+Serials-2019-02-1M_2M_CUNI_OneShot_ArchiveIT1834q_
+Serials-2019-03-1M_6M_CUNI_OneShot_ArchiveIt
+Topics-2019-05-NA-verejnopravni_puvodci
+Topics-2019-05-volby-ep2019-01
+Topics-2019-05-volby-ep2019-02
+udhpshcz-2019-08-26-volby-ep2019 (Requests)
+Totals-2019-07-NIC_CZ
+Test-2019-06-26-cc-naki)
+
+### (v04) harvestType:
+Návrh na změnu jednotnýho pole #harvestType, do budoucna kombinace pole #harvestType a pole #harvestSuffix = dictionary[#harvestFreq]).
+
+- Topics - Speciální výběrová sklizeň
+- Serials - Každoměsíční sklizeň (Kombinace Vyběrových sklizní s různou roční frekvencí)
+- Totals - Celoplošná sklizeň domény
+- Tests - Testovací sklizeň
+- Requests - Vyžádaná sklizeň v spolupráci s jinou institucí
+
+### (v04) harvestSuffix[harvestFreq]
+Přídomek sklizně. Obsahuje 1 až víc polí harvest Freq v zmysle listu.
+
+#### (v04) harvestFreq
+(depr. - V - výběrová sklizeň     
+- T - tematická sklizeň )
+- datum RRRR-MM(-DD) + název - typické pro Topics, Tests a Requests typ sklizne, vynimka - nejde o frekvenci ale specifikaci v v časovým bodě
+- 1M - měsíční frekvence   
+- 2M - dvouměsíční frekvence   
+- 6M - 6ti měsíční frekvence   
+- 12M - roční frekvence   
+- V-1 - jednorázová sklizeň   
+- CZ18 - celoplošná sklizeň  
+- ArchiveIt - jednorázová sklizeň nových semínek
+- OneShot - další přidaná jednorázová semínka 
