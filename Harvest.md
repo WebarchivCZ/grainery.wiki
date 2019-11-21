@@ -113,7 +113,7 @@ Agregovaný záznam názvů, list o 1 nebo více elementech nazvů přejatý z c
 Agregovaný záznam názvů, list o 1 nebo více elementech nazvů přejatý z FN warců [container -> FileName](https://github.com/WebarchivCZ/grainery/wiki/Container)
 
 ### (v04) harvestDirsName
-Agregovaný záznam názvů, list o 1 nebo více elementech názvu přejatý z path - basic - lastDir [container -> path](https://github.com/WebarchivCZ/grainery/wiki/Container)
+Agregovaný záznam názvů, list o 1 nebo více elementech názvu přejatý z paths - basic - parentDir [container -> path](https://github.com/WebarchivCZ/grainery/wiki/Container)
 
 (eg.:
 Serials 2013-07-1M_ArchiveIt_
