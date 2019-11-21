@@ -1,5 +1,5 @@
 ## basic
-Obsahuje podpole:
+Jde o pole pro recType: container, cdx. Obsahuje podpole:
 
 ### absolute
 
@@ -13,7 +13,7 @@ Materská zložka obsahující dany soubor. Dle názvový konvence je často jme
 
 `'parentDir': 'Serials-2013-07-1M_ArchiveIt'`
 
-## Závislá pole
+## Další závislá pole
 
 Pole su závislá na druhu recType:
 
