@@ -36,3 +36,17 @@ _př. {'exhashOfOriginal': '3d16d052bf32939c58c4155f897f1e20', 'exlastHash': '3d
 Hash (otisk) objektu, kontrolní součet, unikátní řetězec znaků, slouží pro budoucí ověření autenticity nebo poškození obsahu. Označuje poslední verzi ověřovacího součtu.
 
 _př. 3d16d052bf32939c58c4155f897f1e20''_
+
+## commentaries
+
+obsahuje podpole exists a text. Určeno pro komentáře k záznamu jako takovýmu.
+
+_př. "commentaries": { "exists": false, "text": "NA" }_
+
+### exists
+
+boolean True-False
+
+### text
+
+Komentář k záznamu.
