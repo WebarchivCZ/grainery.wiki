@@ -26,6 +26,8 @@
 
 -> harvestNameFull
 
+-> isPartOf
+
 -> harvestType
 
 -> harvestSuffix[harvestFreq]
@@ -100,10 +102,18 @@ Status sklizně a validace jejích součástí.
 _př. NonValidated_
 
 
-## (v04)harvestName ->
+## (v04)harvestNameFull:
+Abstrahovaný název sklizně (abstrakce viz níže). Při odkazovaní na sklizeň má jako klíč přednost pole harvestID.
 
-### harvestNameFull
-obsahuje mimo plného pole harvestNameFull:
+
+### (v04) harvestFromWarcinfo:
+Agregovaný záznam názvů, list o 1 nebo více elementech nazvů přejatý z container - isPartOf dle ISO 28500 pro warcinfo. Viz [container -> isPartOf](https://github.com/WebarchivCZ/grainery/wiki/Container). S harvestNameFNtrunc a harvestDirsName sa může rozchádzet, nebo obsahovat více záznamu. Pro další účely zpracování má prioritu. Jenom kdyby ho daná kolekce neobsahovala, abstrahuje se pro vyplnění záznamu Harvest dle vnějšího příznaku harvestNameFNtrunc. V případě inkonzistence i zde je nutný manuální průzkum uložiště.
+
+### (v04) harvestNameFNtrunc
+Agregovaný záznam názvů, list o 1 nebo více elementech nazvů přejatý z FN warců [container -> FileName](https://github.com/WebarchivCZ/grainery/wiki/Container)
+
+### (v04) harvestDirsName
+Agregovaný záznam názvů, list o 1 nebo více elementech názvu přejatý z path - basic - lastDir [container -> path](https://github.com/WebarchivCZ/grainery/wiki/Container)
 
 (eg.:
 Serials 2013-07-1M_ArchiveIt_
