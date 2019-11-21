@@ -11,6 +11,7 @@
 * [[Container (data)]]
    * [[Container]]
    * [[Type]]
+   * [[Paths]]
 * [[CDX (index)]]
    * [[CDX]]
 
