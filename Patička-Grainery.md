@@ -45,7 +45,7 @@ _př. "commentaries": { "exists": false, "text": "NA" }_
 
 ### exists
 
-boolean True-False
+hodnota, boolean true-false
 
 ### text
 
