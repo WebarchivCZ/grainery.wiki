@@ -6,5 +6,6 @@ Container se skládá z těchto sekcí:
 * [[Hlavička Grainery]]
 * [[Container]]
 * [[Type]]
+* [[Paths]]
 * [[Patička Grainery]]
 
