@@ -39,14 +39,17 @@ _př. 3d16d052bf32939c58c4155f897f1e20''_
 
 ## commentaries
 
-obsahuje podpole exists a text. Určeno pro komentáře k záznamu jako takovýmu.
+Obsahuje podpole exists a text. Určeno pro komentáře k záznamu jako takovýmu. Toto pole je určeno pro komentáře ke konkrétním záznamům v bázi.
 
 _př. "commentaries": { "exists": false, "text": "NA" }_
 
 ### exists
 
-hodnota, boolean true-false
+Může nabývat hodnot typu boolean:
+
+* true - komentář byl vložen
+* false - komentář nebyl vložen
 
 ### text
 
-Komentář k záznamu.
+Text komentáře k záznamu.
