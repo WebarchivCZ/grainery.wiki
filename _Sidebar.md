@@ -3,17 +3,18 @@
 
 * [[Popis aplikace]]
 * [[Hlavička Grainery]]
-* [[Patička Grainery]]
 * [[Harvest (sklizeň)]]
    * [[Harvest]]
    * [[HarvestCrawl]]
-   * [[Commentaries]]
+   * [[Paths]]
 * [[Container (data)]]
    * [[Container]]
    * [[Type]]
    * [[Paths]]
 * [[CDX (index)]]
    * [[CDX]]
+   * [[Paths]]
+* [[Patička Grainery]]
 
 
 ### Vývojářská dokumentace
